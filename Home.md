@@ -1,1 +1,1 @@
-Welcome to the carbon wiki!
+Welcome to the Carbon wiki! See the "Pages" tab for a list of things.
