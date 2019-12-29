@@ -1,8 +1,14 @@
-Carbon requires PHP 7.3+ and is tested using Nginx + Ubuntu.
+Mana requires PHP 7.3+ and is tested using Nginx + Ubuntu.
+
+# Requirements
+
+    sudo apt install virtualbox vagrant
+    vagrant plugin install vagrant-hostmanager
 
 # Vagrant Setup
-1. Check out this repository and run `vagrant up`
-2. Load up http://carbon.test
+1. Check out this repository `git clone https://github.com/svandragt/mana` 
+2. run `vagrant up`
+2. Load up http://mana.test
 
 # Manual setup
 
