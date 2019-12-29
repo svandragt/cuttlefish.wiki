@@ -26,12 +26,13 @@ Continue on the [Configuration page](https://github.com/svandragt/carbon/wiki/Co
 
 `vagrant plugin install vagrant-hostmanager` fails with the following error:
 
->conflicting dependencies fog-core (~> 1.43.0) and fog-core (= 1.45.0)
+>conflicting dependencies fog-core (`~> 1.43.0`) and fog-core (= 1.45.0)
 >  Activated fog-core-1.45.0
->  which does not match conflicting dependency (~> 1.43.0)
+>  which does not match conflicting dependency (`~> 1.43.0`)
 
 Fix: Purge the local install and install vagrant from the official website:
 
     sudo apt purge vagrant
     # Download vagrant from https://www.vagrantup.com/downloads.html
     sudo dpkg -i ~/Downloads/vagrant.deb
+    vagrant plugins install vagrant-hostmanager
