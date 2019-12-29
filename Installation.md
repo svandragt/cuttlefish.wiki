@@ -18,3 +18,20 @@ Mana requires PHP 7.3+ and is tested using Nginx + Ubuntu.
 3. Update /etc/hosts to point to carbon.test and load up http://carbon.test
 
 Continue on the [Configuration page](https://github.com/svandragt/carbon/wiki/Configuration).
+
+# Troubleshooting
+
+
+## Hostmanager fails to install
+
+`vagrant plugin install vagrant-hostmanager` fails with the following error:
+
+>conflicting dependencies fog-core (~> 1.43.0) and fog-core (= 1.45.0)
+>  Activated fog-core-1.45.0
+>  which does not match conflicting dependency (~> 1.43.0)
+
+Fix: Purge the local install and install vagrant from the official website:
+
+    sudo apt purge vagrant
+    # Download vagrant from https://www.vagrantup.com/downloads.html
+    sudo dpkg -i ~/Downloads/vagrant.deb
