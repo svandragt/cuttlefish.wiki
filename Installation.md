@@ -7,8 +7,9 @@ Mana requires PHP 7.3+ and is tested using Nginx + Ubuntu.
 
 # Vagrant Setup
 1. Check out this repository `git clone https://github.com/svandragt/mana` 
-2. run `composer update && vagrant up`
-2. Load up http://mana.test
+2. run `cd mana; composer install`
+3. Start the environment via `vagrant up`
+4. Load up http://mana.test
 
 # Manual setup
 
