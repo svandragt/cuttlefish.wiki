@@ -1,39 +1,29 @@
-Mana requires PHP 7.3+ and is tested using Nginx + Ubuntu.
+Mana requires PHP 7.3+ and is tested using Caddy + Alpine linux, and the following packages:
 
-# Requirements
+```bash
+sudo apt install docker.io docker-compose composer
+```
+### Installation
 
-    sudo apt install virtualbox vagrant composer
-    vagrant plugin install vagrant-hostmanager
-
-# Vagrant Setup
 1. Check out this repository `git clone https://github.com/svandragt/mana` 
-2. run `cd mana; composer install`
-3. Start the environment via `vagrant up`
-4. Load up http://mana.test
 
-# Manual setup
+```bash
+cd mana
+# install php requirements
+composer install
+```
 
-1. Check out this repository and point your webserver to the public folder.
-2. Run `composer install`
-2. Copy `src/Configuration-sample.php` to `src/Configuration.php` and override any constants from `public/system/Defaults.php` with your preferences.
-3. Update /etc/hosts to point to carbon.test and load up http://carbon.test
+### Running the project
 
-Continue on the [Configuration page](https://github.com/svandragt/carbon/wiki/Configuration).
+```bash
+# build and run server
+composer run
+# add ip from `ip a | grep "global docker0"`
+echo "172.17.0.1 mana.test" | sudo tee >> /etc/hosts
+```
+
+Open http://mana.test in the browser
 
 # Troubleshooting
 
-
-## Hostmanager fails to install
-
-`vagrant plugin install vagrant-hostmanager` fails with the following error:
-
->conflicting dependencies fog-core (`~> 1.43.0`) and fog-core (= 1.45.0)
->  Activated fog-core-1.45.0
->  which does not match conflicting dependency (`~> 1.43.0`)
-
-Fix: Purge the local install and install vagrant from the official website:
-
-    sudo apt purge vagrant
-    # Download vagrant from https://www.vagrantup.com/downloads.html
-    sudo dpkg -i ~/Downloads/vagrant.deb
-    vagrant plugins install vagrant-hostmanager
+No known issues.
