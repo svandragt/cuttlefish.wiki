@@ -8,4 +8,4 @@ Welcome to the Cuttlefish documentation wiki!
 
 [Tutorials / Example sites](https://github.com/svandragt/cuttlefish/wiki/Showcase) can be added to.
 
-You can see [what I'm planning for upcoming milesones](https://github.com/svandragt/cuttlefish/issues).
+You can see [what I'm planning for upcoming milestones](https://github.com/svandragt/cuttlefish/issues).
