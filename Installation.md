@@ -8,7 +8,7 @@ sudo apt install docker.io docker-compose composer
 1. Check out this repository `git clone https://github.com/svandragt/mana` 
 
 ```bash
-cd mana
+cd cuttlefish
 # install php requirements
 composer install
 ```
@@ -17,12 +17,14 @@ composer install
 
 ```bash
 # build and run server
-composer run
-# add ip from `ip a | grep "global docker0"`
-echo "172.17.0.1 mana.test" | sudo tee >> /etc/hosts
+composer serve
+
+# add ip from docker into the hosts file.
+echo "$( ip a | grep "global docker0" | grep inet | xargs | cut -d' ' -f2 | cut -d'/' -f1
+) cuttlefish.test" | sudo tee >> /etc/hosts
 ```
 
-Open http://mana.test in the browser
+Open http://cuttlefish.test in the browser
 
 # Troubleshooting
 
