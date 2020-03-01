@@ -7,7 +7,7 @@ Cuttlefish itself is a simple PHP 7.3+ application and the Docker container runs
 
 ### Installation
 
-1. Check out this repository `git clone https://github.com/svandragt/mana` 
+1. Check out this repository `git clone https://github.com/svandragt/cuttlefish` 
 
 ```bash
 cd cuttlefish
