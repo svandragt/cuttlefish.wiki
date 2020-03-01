@@ -1,8 +1,10 @@
-Cuttlefish requires PHP 7.3+ and is tested using ElementaryOS, and the following packages:
+You are invited to use the Docker container for development and site creation purposes, which requires the following packages:
 
 ```bash
 sudo apt install docker.io docker-compose composer
 ```
+Cuttlefish itself is a simple PHP 7.3+ application and the Docker container runs Ubuntu 18.04 and Caddy Server, so if you're familiar with setting up a PHP application you could skip Docker.
+
 ### Installation
 
 1. Check out this repository `git clone https://github.com/svandragt/mana` 
