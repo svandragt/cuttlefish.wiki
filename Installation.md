@@ -1,4 +1,4 @@
-Mana requires PHP 7.3+ and is tested using Caddy + Alpine linux, and the following packages:
+Cuttlefish requires PHP 7.3+ and is tested using ElementaryOS, and the following packages:
 
 ```bash
 sudo apt install docker.io docker-compose composer
