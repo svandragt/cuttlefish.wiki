@@ -20,8 +20,8 @@ composer install
 composer serve
 
 # add ip from docker into the hosts file.
-echo "$( ip a | grep "global docker0" | grep inet | xargs | cut -d' ' -f2 | cut -d'/' -f1
-) cuttlefish.test" | sudo tee >> /etc/hosts
+CF_IP=$(ip a | grep "global docker0" | grep inet | xargs | cut -d' ' -f2 | cut -d'/' -f1)
+echo "${CF_IP} cuttlefish.test" | sudo tee -a /etc/hosts
 ```
 
 Open http://cuttlefish.test in the browser
