@@ -1,3 +1,5 @@
+These are based on changes in https://github.com/svandragt/cuttlefish/pull/106.
+
 # Installation Requirements
 
 You are invited to use the vagrant VM for development and site creation purposes. This has the following requirements:
