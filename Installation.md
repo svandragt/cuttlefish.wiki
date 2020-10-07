@@ -4,7 +4,7 @@ You are invited to use the vagrant Vm for development and site creation purposes
 sudo apt install vagrant virtualbox
 ```
 
-Cuttlefish itself is a simple PHP 7.3+ application and the Vagrant vm container runs Ubuntu 18.04 and Nginx, so if you're familiar with setting up a PHP application and you don’t need a debugger just skip this and run `composer serve`.
+Cuttlefish itself is a simple PHP 7.4 application and the Vagrant virtual machine runs Ubuntu 20.04 and Nginx. However, if you're familiar with setting up a PHP application and you don’t need a debugger it's also possible to run `composer serve`.
 
 ### Installation
 
