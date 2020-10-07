@@ -1,31 +1,30 @@
-You are invited to use the vagrant Vm for development and site creation purposes, which requires the following packages:
+# Installation Requirements
+
+You are invited to use the vagrant VM for development and site creation purposes. This has the following requirements:
+
+- [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+- [Vagrant](https://www.vagrantup.com/downloads)
+
+On a Debian based Linux such as Ubuntu, these can be installed via `sudo apt install vagrant virtualbox`.
+
+# Installation
 
 ```bash
-sudo apt install vagrant virtualbox
-```
-
-Cuttlefish itself is a simple PHP 7.4 application and the Vagrant virtual machine runs Ubuntu 20.04 and Nginx. However, if you're familiar with setting up a PHP application and you don’t need a debugger it's also possible to run `composer serve`.
-
-### Installation
-
-1. Check out this repository `git clone https://github.com/svandragt/cuttlefish` 
-
-```bash
+# Check out this repository
+git clone https://github.com/svandragt/cuttlefish
 cd cuttlefish
-# install php requirements
-composer install
+
+# Install the Vagrant hostmanager plugin
+./setup.sh
 ```
 
-### Running the project
+# Running the project
 
 ```bash
-# built in webserver:
-composer serve
-# vagrant
 vagrant up
 ```
 
-Open the site in the browser
+Open the site in the browser!
 
 # Troubleshooting
 
