@@ -30,7 +30,9 @@ Open the site in the browser!
 
 # Troubleshooting
 
-## Conflicting dependencies fog-core
+## Setup.sh
+
+### Conflicting dependencies fog-core
 
 When trying to install the vagrant-hostmanager plugin on an outdated version of vagrant, you receive the following error message:
 
@@ -55,3 +57,17 @@ conflicting dependencies fog-core (~> 1.43.0) and fog-core (= 1.45.0)
 ```
 
 Solution: update vagrant from vagrantup.com and try again.
+
+## Composer install
+
+### Problem installing dependencies
+
+When running `vagrant up`, `vagrant provision` or `vagrant ssh -c 'composer install'` you encounter the following error:
+
+```
+  [RuntimeException]                                                                              
+  Could not scan for classes inside "/vagrant/vendor/symfony/polyfill-php80/Resources/stubs" whi  
+  ch does not appear to be a file nor a folder  
+```
+
+Solution: run `vagrant ssh -c 'composer install --prefer-source'` (not sure why this works, help wanted).
