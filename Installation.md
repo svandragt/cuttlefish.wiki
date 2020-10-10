@@ -62,12 +62,4 @@ Solution: update vagrant from vagrantup.com and try again.
 
 ### Problem installing dependencies
 
-When running `vagrant up`, `vagrant provision` or `vagrant ssh -c 'composer install'` you encounter the following error:
-
-```
-  [RuntimeException]                                                                              
-  Could not scan for classes inside "/vagrant/vendor/symfony/polyfill-php80/Resources/stubs" whi  
-  ch does not appear to be a file nor a folder  
-```
-
-Solution: run `vagrant ssh -c 'composer install --prefer-source'` (not sure why this works, help wanted).
+See https://github.com/svandragt/cuttlefish/issues/107
