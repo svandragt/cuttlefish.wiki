@@ -7,7 +7,7 @@ You are invited to use the vagrant VM for development and site creation purposes
 - [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
 - [Vagrant](https://www.vagrantup.com/downloads)
 
-On a Debian based Linux such as Ubuntu, these can be installed via `sudo apt install vagrant virtualbox`.
+On a Debian based Linux such as Ubuntu, virtualbox can be installed via `sudo apt install virtualbox`.
 
 # Installation
 
