@@ -30,4 +30,28 @@ Open the site in the browser!
 
 # Troubleshooting
 
-No known issues.
+## Conflicting dependencies fog-core
+
+When trying to install the vagrant-hostmanager plugin on an outdated version of vagrant, you receive the following error message:
+
+```
+$ ./setup.sh 
+Installing the 'vagrant-hostmanager' plugin. This can take a few minutes...
+Bundler, the underlying system Vagrant uses to install plugins,
+reported an error. The error is shown below. These errors are usually
+caused by misconfigured plugin installations or transient network
+issues. The error from Bundler is:
+
+conflicting dependencies fog-core (~> 1.43.0) and fog-core (= 1.45.0)
+  Activated fog-core-1.45.0
+  which does not match conflicting dependency (~> 1.43.0)
+
+  Conflicting dependency chains:
+    fog-core (= 1.45.0), 1.45.0 activated
+
+  versus:
+    vagrant-libvirt (> 0), 0.0.41 activated, depends on
+    fog-core (~> 1.43.0)
+```
+
+Solution: update vagrant from vagrantup.com and try again.
