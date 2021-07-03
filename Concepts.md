@@ -1,15 +1,11 @@
-__Posts__ are listed in the index page. Pages contain a section of YAML followed by Markdown, by default.<br>
-__Pages__ just contain markdown content, by default. In the _basic_ theme, pages are linked from the footer. <br>
-__Configuration__ settings override the defaults.<br>
-Manage your __data models and theming logic__ using the MVC classes in the _public/application_ folder.<br>
-
+* Cuttlefish framework functionality exists in the `site/www/system` folder.
+* Cuttlefish\blog functionality exists in the `site/www/application` folder. Cuttlefish is not limited to blogs.
 
 ## Request object:
 
 -	Cache
 -	Log
 -	Environment
--	Security
 -	Controller
 	-	Records
 	-	Model
@@ -40,3 +36,9 @@ Manage your __data models and theming logic__ using the MVC classes in the _publ
 -	Html (templated content)
 -	Feed (xml representation)
 -	File (download)
+
+# Blog Application
+__Posts__ are listed in the index page. Pages contain a section of YAML followed by Markdown, by default.<br>
+__Pages__ just contain markdown content, by default. In the _basic_ theme, pages are linked from the footer. <br>
+__Configuration__ settings override the defaults.<br>
+Manage your __data models and theming logic__ using the MVC classes in the _site/www/application_ folder.<br>
