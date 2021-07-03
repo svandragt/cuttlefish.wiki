@@ -1,0 +1,1 @@
+Support for `.env` files is available, using [dotenv](https://github.com/vlucas/phpdotenv) for any secrets, which should not be committed to the codebase. For example API Keys.
