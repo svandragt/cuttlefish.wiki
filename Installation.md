@@ -1,6 +1,17 @@
-# Installation Requirements
+# Requirements
 
-Cuttlefish can be run from the builtin PHP webserver.
+Cuttlefish requires:
+
+- [Composer 2](https://getcomposer.org/download/)
+- [PHP 7.4](https://www.php.net/)
+
+For example, these can be installed using Homebrew via `brew install php@7.4 composer`
+
+## Optional Requirements
+
+- [psh](https://github.com/svandragt/psh) To start a shell with the right tooling activated.
+- Contributors: 
+  - [phive](https://github.com/phar-io/phive) Installs PHP linting.
 
 # Installation
 
@@ -11,6 +22,7 @@ cd cuttlefish
 composer setup
 ```
 
+
 # Running the project
 
 ```bash
@@ -20,4 +32,4 @@ Open the site in the browser!
 
 # Troubleshooting
 
-There are no known issues
+There are no known issues.
