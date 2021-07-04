@@ -16,19 +16,19 @@ For example, these can be installed using Homebrew via `brew install php@7.4 com
 # Installation
 
 ```bash
-# Check out this repository
-git clone https://github.com/svandragt/cuttlefish
-cd cuttlefish
-composer setup
+$ git clone https://github.com/svandragt/cuttlefish && cd cuttlefish
+$ composer setup
 ```
 
 
 # Running the project
 
 ```bash
-composer serve
+$ composer serve
+> php -S localhost:8080 -t site/www/
+[Sun Jul  4 21:30:01 2021] PHP 7.4.20 Development Server ([http://localhost:8080](http://localhost:8080)) started
 ```
-Open the site in the browser!
+Open [the site](http://localhost:8080) in the browser!
 
 # Troubleshooting
 
