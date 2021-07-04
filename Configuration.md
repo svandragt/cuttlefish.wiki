@@ -11,9 +11,8 @@ Great! Now you can [add content](https://github.com/svandragt/carbon/wiki/Conten
 
 ## Turn off Pretty Urls
 
-By default Carbon uses Apache's mod_rewrite and IIS'es URL rewrite to keep urls nice. You can disable this behaviour by opening `site/www/Configuration.php` and set `const INDEX_PAGE = '/index.php';`. This adds `/index.php` to all urls (eg: [/index.php/admin/new](http://localhost/index.php/admin/new) instead of [/admin/new](http://localhost/admin/new));
-
+By default Cuttlefish keep urls nice and clean. If this doesn't work for you, disable this behaviour by opening `site/www/Configuration.php` and set `const INDEX_PAGE = '/index.php';`. This adds `/index.php` to all urls (eg: `/index.php/` instead of `/admin/new`.
 
 ## Caching
 
-To enable caching: open `public/Configuration.php` and set `const CACHE_ENABLED = true;`. Pages remain cached until its cache-file is deleted, manually.
+To enable caching: open `public/Configuration.php` and set `const CACHE_ENABLED = true;`. Pages remain cached until its cache-file is deleted, manually. Cache files are stored in the `site/data/_cache` folder by default, change this in the `Configuration.php` file.
