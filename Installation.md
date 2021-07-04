@@ -33,3 +33,6 @@ Open [localhost:8080](http://localhost:8080) in the browser!
 # Troubleshooting
 
 There are no known issues.
+
+# Next step
+Continue with the [site configuration](https://github.com/svandragt/cuttlefish/wiki/Configuration).
