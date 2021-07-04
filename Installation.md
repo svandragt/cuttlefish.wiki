@@ -26,9 +26,9 @@ $ composer setup
 ```bash
 $ composer serve
 > php -S localhost:8080 -t site/www/
-[Sun Jul  4 21:30:01 2021] PHP 7.4.20 Development Server ([http://localhost:8080](http://localhost:8080)) started
+[Sun Jul  4 21:30:01 2021] PHP 7.4.20 Development Server (http://localhost:8080) started
 ```
-Open [the site](http://localhost:8080) in the browser!
+Open [localhost:8080](http://localhost:8080) in the browser!
 
 # Troubleshooting
 
