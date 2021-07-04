@@ -16,3 +16,11 @@ By default Cuttlefish keep urls nice and clean. If this doesn't work for you, di
 ## Caching
 
 To enable caching: open `public/Configuration.php` and set `const CACHE_ENABLED = true;`. Pages remain cached until its cache-file is deleted, manually. Cache files are stored in the `site/data/_cache` folder by default, change this in the `Configuration.php` file.
+
+
+# Next step
+
+Feel free to:
+
+  * [Add content](https://github.com/svandragt/carbon/wiki/Content).
+  * [Learn Cuttlefish concepts](https://github.com/svandragt/carbon/wiki/Concepts).
